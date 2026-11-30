@@ -297220,5 +297220,29 @@
     "set_paused",
     "transfer_admin",
     "set_point_signer"
-  ]
+  ],
+  "40137": [
+    "swap",
+    "swap_min_output",
+    "swap_exact_input",
+    "receive",
+    "set_phantom"
+  ],
+  "40138": [
+    "execute_route",
+    "receive",
+    "update_admin",
+    "set_fee",
+    "remove_fee",
+    "update_fee_collector",
+    "emergency_withdraw",
+    "register_tax_token",
+    "deregister_tax_token",
+    "authorize_flash_signer",
+    "revoke_flash_signer",
+    "set_flash_unrestricted",
+    "flash_route",
+    "flash_callback"
+  ],
+  "40139": []
 }
