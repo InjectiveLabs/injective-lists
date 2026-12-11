@@ -124,6 +124,37 @@
     "minNotional": 1000000
   },
   {
+    "marketId": "0x23b4359f22d3d22f1e60b3d31bfba9e15b86d13f668e64d013299a694c3805ee",
+    "marketStatus": "active",
+    "ticker": "as/sda",
+    "baseDenom": "inj",
+    "quoteDenom": "peggy0xB8c77482e45F1F44dE1745F52C74426C631bDD52",
+    "quoteToken": {
+      "name": "Binance Coin",
+      "address": "0xB8c77482e45F1F44dE1745F52C74426C631bDD52",
+      "symbol": "BNB",
+      "logo": "https://imagedelivery.net/lPzngbR8EltRfBOi_WYaXw/f24123a4-23f4-4da2-6b0a-b922b2c31d00/public",
+      "decimals": 18,
+      "coinGeckoId": "",
+      "tokenType": "unknown"
+    },
+    "baseToken": {
+      "name": "Injective",
+      "address": "inj",
+      "symbol": "INJ",
+      "logo": "https://imagedelivery.net/lPzngbR8EltRfBOi_WYaXw/7123d071-0def-459a-16b9-d85e8ea04700/public",
+      "decimals": 18,
+      "coinGeckoId": "",
+      "tokenType": "unknown"
+    },
+    "makerFeeRate": "-0.00005",
+    "takerFeeRate": "0.0005",
+    "serviceProviderFee": "0.4",
+    "minPriceTickSize": 0.001,
+    "minQuantityTickSize": 1000000000000000,
+    "minNotional": 1000000000000000000
+  },
+  {
     "marketId": "0x26413a70c9b78a495023e5ab8003c9cf963ef963f6755f8b57255feb5744bf31",
     "marketStatus": "active",
     "ticker": "LINK/USDT",
