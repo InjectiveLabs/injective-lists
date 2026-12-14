@@ -17,10 +17,10 @@ const evmMainnetUpgrade = {
 }
 
 export const chainUpgradeConfig: ChainConfig | Record<string, never> = {
-  blockHeight: 193145000,
-  disableMaintenance: true,
+  blockHeight: 196423000,
+  disableMaintenance: false,
   proposalMsg:
-    'Scheduled maintenance on November 24th, 2026 at ~14:30 UTC to implement the Injective Veyra Mainnet Upgrade.',
+    'Scheduled maintenance on December 17th, 2026 at ~14:30 UTC to implement the Injective Mainnet Performance Upgrade.',
   explorer: false,
   trueCurrent: false,
   hub: false,
