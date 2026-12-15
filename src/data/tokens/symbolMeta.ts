@@ -2392,14 +2392,14 @@ export const symbolMeta: Record<string, TokenSymbolMeta> = {
     logo: 'zztop.webp',
     symbol: 'ZZTOP',
     coinGeckoId: ''
- },
+  },
 
   T42: {
     decimals: 6,
     name: 'TeaForTwo',
     logo: 't42.webp',
     symbol: 'T42',
-    coinGeckoId: '',
+    coinGeckoId: ''
   },
 
   CULT: {
@@ -2407,7 +2407,7 @@ export const symbolMeta: Record<string, TokenSymbolMeta> = {
     name: 'Cult of Anons',
     logo: 'cult.webp',
     symbol: 'CULT',
-    coinGeckoId: '',
+    coinGeckoId: ''
   },
 
   DOJOFUN: {
@@ -2415,7 +2415,7 @@ export const symbolMeta: Record<string, TokenSymbolMeta> = {
     name: 'DojoFun',
     logo: 'dojofun.png',
     symbol: 'DOJO',
-    coinGeckoId: '',
+    coinGeckoId: ''
   },
 
   SPROUT: {
@@ -2492,7 +2492,7 @@ export const symbolMeta: Record<string, TokenSymbolMeta> = {
 
   MCDs: {
     decimals: 18,
-    name: 'McDonald\'s Corporation - Swimmer',
+    name: "McDonald's Corporation - Swimmer",
     symbol: 'MCDs',
     logo: 'swimmer-mcds.svg',
     coinGeckoId: 'mcdonald-s-xstock'
@@ -2608,4 +2608,12 @@ export const symbolMeta: Record<string, TokenSymbolMeta> = {
     symbol: 'INJIVA',
     coinGeckoId: ''
   },
+
+  AST: {
+    decimals: 9,
+    name: 'Astatine',
+    logo: 'astatine.png',
+    symbol: 'AST',
+    coinGeckoId: ''
+  }
 }
