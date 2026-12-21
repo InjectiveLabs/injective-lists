@@ -680,5 +680,15 @@ export const mainnetTokens: TokenFactorySource[] = [
     ...symbolMeta.MRNAs,
     creator: 'inj1wjj53mxu4pyx2sc5gqkelra3jg222qyv7rjuy3',
     subdenom: 'MRNA.SWIMMER'
+  },
+  {
+    ...symbolMeta.SODA,
+    creator: 'inj1d036ftaatxpkqsu9hja8r24rv3v33chz3appxp',
+    subdenom: 'soda'
+  },
+  {
+    ...symbolMeta.AST,
+    creator: 'inj19w9el92e4xtrx9dg8fzqpk5xsf6tufkqwum47n',
+    subdenom: 'AST'
   }
 ]

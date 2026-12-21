@@ -2608,4 +2608,20 @@ export const symbolMeta: Record<string, TokenSymbolMeta> = {
     symbol: 'INJIVA',
     coinGeckoId: ''
   },
+
+  SODA: {
+    decimals: 18,
+    name: 'SODAX',
+    logo: 'soda.webp',
+    symbol: 'SODA',
+    coinGeckoId: 'sodax'
+  },
+
+  AST: {
+    decimals: 9,
+    name: 'Astatine',
+    logo: 'astatine.webp',
+    symbol: 'AST',
+    coinGeckoId: ''
+  }
 }
