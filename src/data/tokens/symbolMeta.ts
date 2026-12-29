@@ -2623,5 +2623,13 @@ export const symbolMeta: Record<string, TokenSymbolMeta> = {
     logo: 'astatine.webp',
     symbol: 'AST',
     coinGeckoId: ''
+  },
+
+  KRW1: {
+    decimals: 18,
+    name: 'KRW1',
+    logo: 'krw1.png',
+    symbol: 'KRW1',
+    coinGeckoId: ''
   }
 }
