@@ -4495,6 +4495,35 @@
     }
   },
   {
+    "ticker": "FVeQzfVLEn/USDT PERP",
+    "marketId": "0x80c5bf38ad35b994977687f62a6781f9d603c67319897f066be95114ae825981",
+    "oracleBase": "0xfbad167f1bdaaac98fe433dd9260a9f817840ecb4871722a1b452b2a8e2810ec",
+    "oracleType": "pyth",
+    "quoteDenom": "peggy0xdAC17F958D2ee523a2206206994597C13D831ec7",
+    "oracleQuote": "0xUSD",
+    "isPerpetual": true,
+    "marketStatus": "active",
+    "makerFeeRate": "0.0001",
+    "takerFeeRate": "0.002",
+    "oracleScaleFactor": 6,
+    "reduceMarginRatio": "0.05",
+    "initialMarginRatio": "0.02",
+    "serviceProviderFee": "0.4",
+    "maintenanceMarginRatio": "0.01",
+    "minNotional": 1000000,
+    "minPriceTickSize": 10000,
+    "minQuantityTickSize": 0.01,
+    "quoteToken": {
+      "coinGeckoId": "",
+      "name": "Tether",
+      "logo": "https://imagedelivery.net/lPzngbR8EltRfBOi_WYaXw/e46e1742-fb16-4393-cc40-83b20e875400/public",
+      "symbol": "USDT",
+      "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+      "decimals": 6,
+      "tokenType": "unknown"
+    }
+  },
+  {
     "ticker": "GFI/USDC PERP",
     "marketId": "0x80df61dce8a2c5173bf127565d32948dd28ab9264a26591dddc7c503392e5063",
     "oracleBase": "GFI",
@@ -5128,6 +5157,35 @@
       "logo": "https://imagedelivery.net/lPzngbR8EltRfBOi_WYaXw/c09b0eff-fd4a-4756-e5c9-f6bf8ac0c900/public",
       "symbol": "USDC",
       "address": "0xa00C59fF5a080D2b954d0c75e46E22a0c371235a",
+      "decimals": 6,
+      "tokenType": "unknown"
+    }
+  },
+  {
+    "ticker": "FVbBhoLyCY/USDT PERP",
+    "marketId": "0x9c152e8790730db74940edd3493626c437094e1ae92c10a903b6b028537dfb6b",
+    "oracleBase": "0x449b69d031b5e2f431ae7e3be38191adfaa1d674b10159641b6de45b93456822",
+    "oracleType": "pyth",
+    "quoteDenom": "peggy0xdAC17F958D2ee523a2206206994597C13D831ec7",
+    "oracleQuote": "0xUSD",
+    "isPerpetual": true,
+    "marketStatus": "active",
+    "makerFeeRate": "0.0001",
+    "takerFeeRate": "0.002",
+    "oracleScaleFactor": 6,
+    "reduceMarginRatio": "0.05",
+    "initialMarginRatio": "0.02",
+    "serviceProviderFee": "0.4",
+    "maintenanceMarginRatio": "0.01",
+    "minNotional": 1000000,
+    "minPriceTickSize": 10000,
+    "minQuantityTickSize": 0.01,
+    "quoteToken": {
+      "coinGeckoId": "",
+      "name": "Tether",
+      "logo": "https://imagedelivery.net/lPzngbR8EltRfBOi_WYaXw/e46e1742-fb16-4393-cc40-83b20e875400/public",
+      "symbol": "USDT",
+      "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
       "decimals": 6,
       "tokenType": "unknown"
     }
