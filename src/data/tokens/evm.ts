@@ -73,5 +73,9 @@ export const mainnetTokens = [
   {
     ...symbolMeta.INJIVA,
     address: 'erc20:0xc3dD627938376fFe1a0a11b1E8F9ab8B61D8ACcF'
+  },
+  {
+    ...symbolMeta.KRW1,
+    address: 'erc20:0xBEd095c1a5ddF9F9C221e1Cf24633080937bcFc7'
   }
 ]
